@@ -4,7 +4,7 @@
  * Plugin Name: Override String Translations
  * Plugin URI: https://wordpress-plugins.luongovincenzo.it/plugin/wp-override-translations
  * Description: Change any text of WordPress, WooCommerce, plugins and themes from the admin panel.
- * Version: 4.1.0
+ * Version: 4.2.0
  * Author: Vincenzo Luongo
  * Author URI: https://www.luongovincenzo.it/
  * License: GPLv2 or later
@@ -21,7 +21,7 @@ if (!defined('ABSPATH')) {
 
 define('WP_OVERRIDE_TRANSLATIONS', 'wp_override_translations_options');
 define('WP_OVERRIDE_TRANSLATIONS_LINES', 'wp_override_translations_options_lines');
-define('WP_OVERRIDE_TRANSLATIONS_VERSION', '4.1.0');
+define('WP_OVERRIDE_TRANSLATIONS_VERSION', '4.2.0');
 
 define('WP_OVERRIDE_TRANSLATIONS_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('WP_OVERRIDE_TRANSLATIONS_PLUGIN_DIR', plugin_dir_path(__FILE__));

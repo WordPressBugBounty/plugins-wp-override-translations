@@ -2,9 +2,9 @@
 Contributors: vluongo
 Tags: gettext, string translations, override translation, woocommerce translate, translation management
 Requires at least: 5.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.1.0
+Stable tag: 4.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -68,6 +68,10 @@ They are removed together with the plugin. Deactivating it keeps them.
 1. Settings page: the original text, its replacement and, for JS mode, the CSS selector of the element that contains it.
 
 == Changelog ==
+
+= 4.2.0 =
+* Tested up to WordPress 7.2.
+* Faster pages: each text is replaced once per page load instead of every time it is shown, which matters on sites with many overrides.
 
 = 4.1.0 =
 * Tested up to WordPress 7.1.

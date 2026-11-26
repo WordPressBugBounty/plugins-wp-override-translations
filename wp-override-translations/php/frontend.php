@@ -9,6 +9,7 @@ class WP_Override_Translations {
     protected $search = [];
     protected $replace = [];
     protected $jsEnabledTranslations = [];
+    protected $cache = [];
 
     public function __construct() {
         $overrides = get_option(WP_OVERRIDE_TRANSLATIONS_LINES);
@@ -57,6 +58,15 @@ class WP_Override_Translations {
     }
 
     public function apply_translate_string($translatedString) {
+        // A page translates the same strings many times: each one is replaced once per request
+        if (!isset($this->cache[$translatedString])) {
+            $this->cache[$translatedString] = $this->override_text($translatedString);
+        }
+
+        return $this->cache[$translatedString];
+    }
+
+    protected function override_text($translatedString) {
 
         if (strpos($translatedString, '<') === false) {
             return str_ireplace($this->search, $this->replace, $translatedString);
